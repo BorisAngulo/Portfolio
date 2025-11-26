@@ -1,4 +1,3 @@
-import './App.css'
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Home from './screens/Home';
 import Experience from './screens/Experience';
@@ -9,7 +8,7 @@ function App() {
 
   return (
       <Router>
-        <div className="App">
+        <div className='App'>
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/experience" element={<Experience />} />
