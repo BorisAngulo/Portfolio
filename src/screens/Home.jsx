@@ -1,7 +1,10 @@
+import Header from "../components/header";
 
 const Home = () => {
     return (
-        <div className="min-h-screen bg-gray-900 text-white flex items-center justify-center">
+        <>
+        <Header />
+        <div className="min-h-screen text-white flex items-center justify-center">
             <div className="text-center">
                 <h1 className="text-6xl font-bold text-blue-400 mb-4">
                     Boris Angulo
@@ -19,6 +22,7 @@ const Home = () => {
                 </div>
             </div>
         </div>
+        </>
     );
 };
 

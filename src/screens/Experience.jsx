@@ -1,7 +1,8 @@
-
+import Header from "../components/header";
 const Experience = () => {
-    return (
+    return (    
         <div>
+            <Header />
             <h1>Bienvenido a Experience</h1>
         </div>
     );
